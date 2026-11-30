@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-11-30",
   "scholar_user_id": "aJnvh8gAAAAJ",
   "scholar_url": "https://scholar.google.com/citations?user=aJnvh8gAAAAJ&hl=en",
   "highlight_names": [
@@ -89,6 +89,8 @@
       "year": 2026,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aJnvh8gAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aJnvh8gAAAAJ:kVjdVfd2voEC",
       "author_source": "Crossref",
+      "published_date": "2026-03-26",
+      "doi": "10.1056/aioa2500595",
       "is_highlight": true
     },
     {
@@ -127,6 +129,8 @@
       "year": 2026,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aJnvh8gAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aJnvh8gAAAAJ:lgwcVrK6X84C",
       "author_source": "Crossref",
+      "published_date": "2026-01-06",
+      "doi": "10.1038/s41551-025-01574-7",
       "is_highlight": true
     },
     {
@@ -157,7 +161,9 @@
       "venue": "Biocomputing 2026: Proceedings of the Pacific Symposium, 236-250, 2026",
       "year": 2026,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aJnvh8gAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aJnvh8gAAAAJ:CaZNVDsoPx4C",
-      "author_source": "https://pubmed.ncbi.nlm.nih.gov/41758145/",
+      "author_source": "Crossref",
+      "published_date": "2025-12-14",
+      "doi": "10.1142/9789819824755_0017",
       "is_highlight": false
     },
     {
@@ -166,9 +172,9 @@
       "venue": "Biocomputing 2026: Proceedings of the Pacific Symposium, 42-56, 2026",
       "year": 2026,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aJnvh8gAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aJnvh8gAAAAJ:buQ7SEKw-1sC",
-      "author_source": "Crossref",
       "published_date": "2025-12-14",
       "doi": "10.1142/9789819824755_0004",
+      "author_source": "Crossref",
       "is_highlight": false
     },
     {
